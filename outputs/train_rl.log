@@ -1,0 +1,35 @@
+2026-03-24 14:30:50.181 | INFO     | __main__:run:66 - Data: feat_dim=81 n_channels=9
+2026-03-24 14:30:51.653 | INFO     | __main__:run:76 - Loaded train=27,896  test=8,404 windows
+2026-03-24 14:30:51.681 | INFO     | __main__:run:85 - LSTM predictor loaded
+2026-03-24 14:30:51.682 | INFO     | __main__:run:98 - StateBuilder ready | state_dim=167
+2026-03-24 14:30:51.682 | INFO     | __main__:run:130 - Starting RL training in NORMAL mode
+2026-03-24 14:30:51.683 | INFO     | src.rl.train_rl:train_dqn:120 - Subsampling training data: 27,896 -> 5,000 windows
+2026-03-24 14:30:51.705 | INFO     | src.rl.env:build_episodes:209 - Built 10 episodes (sessions) for RL
+2026-03-24 14:30:51.933 | INFO     | src.rl.train_rl:train_dqn:162 - No checkpoint found — starting fresh
+2026-03-24 14:30:51.936 | INFO     | src.rl.train_rl:train_dqn:176 - DQN training | episodes=40 start=1 | state_dim=167 | episodes=10 sessions | buffer=3000 batch=32
+2026-03-24 14:30:59.040 | INFO     | src.rl.train_rl:train_dqn:222 - [  1/40] avg_reward=-96.100 | epsilon=1.000 | loss=0.00000 | buf=100 | 7.1s/ep | ETA 4.6m
+2026-03-24 14:30:59.042 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_best.pt
+2026-03-24 14:30:59.042 | INFO     | src.rl.train_rl:train_dqn:235 -   * Best reward updated: -96.100 -> dqn_best.pt
+2026-03-24 14:32:19.708 | INFO     | src.rl.train_rl:train_dqn:222 - [ 10/40] avg_reward=-72.250 | epsilon=0.493 | loss=0.00239 | buf=1,000 | 8.8s/ep | ETA 4.4m
+2026-03-24 14:32:19.715 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_best.pt
+2026-03-24 14:32:19.715 | INFO     | src.rl.train_rl:train_dqn:235 -   * Best reward updated: -72.250 -> dqn_best.pt
+2026-03-24 14:32:19.723 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_ep0010.pt
+2026-03-24 14:34:33.027 | INFO     | src.rl.train_rl:train_dqn:222 - [ 20/40] avg_reward=-14.900 | epsilon=0.050 | loss=0.03580 | buf=2,000 | 13.3s/ep | ETA 4.4m
+2026-03-24 14:34:33.031 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_best.pt
+2026-03-24 14:34:33.031 | INFO     | src.rl.train_rl:train_dqn:235 -   * Best reward updated: -14.900 -> dqn_best.pt
+2026-03-24 14:34:33.033 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_ep0020.pt
+2026-03-24 14:35:54.408 | INFO     | src.rl.train_rl:train_dqn:222 - [ 30/40] avg_reward=+8.890 | epsilon=0.050 | loss=0.06538 | buf=3,000 | 8.1s/ep | ETA 1.4m
+2026-03-24 14:35:54.424 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_best.pt
+2026-03-24 14:35:54.424 | INFO     | src.rl.train_rl:train_dqn:235 -   * Best reward updated: +8.890 -> dqn_best.pt
+2026-03-24 14:35:54.427 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_ep0030.pt
+2026-03-24 14:37:15.847 | INFO     | src.rl.train_rl:train_dqn:222 - [ 40/40] avg_reward=+3.700 | epsilon=0.050 | loss=0.13222 | buf=3,000 | 8.1s/ep | ETA 0s
+2026-03-24 14:37:15.847 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_ep0040.pt
+2026-03-24 14:37:15.861 | INFO     | src.rl.dqn_agent:save:192 - DQN checkpoint → outputs\checkpoints\dqn_final.pt
+2026-03-24 14:37:15.864 | INFO     | src.rl.train_rl:train_dqn:253 - RL training done | 40 episodes | best_reward=+8.890 | total_time=6.4m
+2026-03-24 14:37:15.866 | INFO     | __main__:run:145 - Training wall-clock time: 6.4 minutes
+2026-03-24 14:37:15.897 | INFO     | src.rl.dqn_agent:load:201 - DQN loaded from outputs\checkpoints\dqn_best.pt (step=2801)
+2026-03-24 14:37:15.898 | INFO     | __main__:run:161 - Evaluating using dqn_best.pt
+2026-03-24 14:37:15.929 | INFO     | src.rl.env:build_episodes:209 - Built 3 episodes (sessions) for RL
+2026-03-24 14:37:37.380 | INFO     | src.rl.train_rl:evaluate_dqn:343 - DQN Eval: {'precision': 0.0, 'recall': 0.0, 'f1_score': 0.0, 'false_alarm_rate': 0.0, 'early_detection_rate': 0.0, 'avg_detection_delay': 0.0, 'total_reward': 30.0, 'n_steps': 300, 'confusion_matrix': [[300]], 'action_distribution': {'action_0': 300, 'action_1': 0, 'action_2': 0, 'action_3': 0, 'action_4': 0}}
+2026-03-24 14:37:37.383 | INFO     | __main__:run:173 - RL test metrics -> outputs\metrics/rl_test_metrics.json
+2026-03-24 14:37:37.383 | INFO     | __main__:run:174 - Final: {'precision': 0.0, 'recall': 0.0, 'f1_score': 0.0, 'false_alarm_rate': 0.0, 'early_detection_rate': 0.0, 'avg_detection_delay': 0.0, 'total_reward': 30.0, 'n_steps': 300, 'confusion_matrix': [[300]], 'action_distribution': {'action_0': 300, 'action_1': 0, 'action_2': 0, 'action_3': 0, 'action_4': 0}}

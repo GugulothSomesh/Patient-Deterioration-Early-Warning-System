@@ -1,0 +1,55 @@
+# configs/paths.yaml
+# ─────────────────────────────────────────────────────────────
+# Edit these paths to match your local dataset locations.
+# Use forward slashes or double-backslashes on Windows.
+# ─────────────────────────────────────────────────────────────
+
+datasets:
+  wesad:
+    root: "C:/Users/somes/OneDrive/Desktop/SEMESTER_2_IIITM/M.TECH_2nd_Semister/Reinforcement_Learning/RL_Project/WESAD"
+    # Expected structure:
+    #   D:/Datasets/WESAD/S2/S2.pkl
+    #   D:/Datasets/WESAD/S3/S3.pkl
+    #   ...
+    #   D:/Datasets/WESAD/S17/S17.pkl
+    #   (S12 is missing in the original release)
+    subjects: ["S2","S3","S4","S5","S6","S7","S8","S9","S10","S11","S13","S14","S15","S16","S17"]
+
+  ppg_dalia:
+    root: "C:/Users/somes/OneDrive/Desktop/SEMESTER_2_IIITM/M.TECH_2nd_Semister/Reinforcement_Learning/RL_Project\PPG_FieldStudy"
+    # Expected structure:
+    #   D:/Datasets/PPG-DaLiA/PPG_FieldStudy/S1/S1.pkl
+    #   ...
+    #   D:/Datasets/PPG-DaLiA/PPG_FieldStudy/S15/S15.pkl
+    subjects: ["S1","S2","S3","S4","S5","S6","S7","S8","S9","S10","S11","S12","S13","S14","S15"]
+
+  mimic3:
+    root: "C:/Users/somes/OneDrive/Desktop/SEMESTER_2_IIITM/MTP/ICU_DATASETS/MIMIC_III_Dataset_500"
+    # Required CSV files (standard MIMIC-III export):
+    patients_file: "PATIENTS.csv"
+    admissions_file: "ADMISSIONS.csv"
+    icustays_file: "ICUSTAYS.csv"
+    chartevents_file: "CHARTEVENTS.csv"
+    # Optional compressed versions (.csv.gz) also supported
+    max_patients: 500        # limit to N patients for memory safety on 16GB RAM
+    chunk_size: 100000       # rows per chunk when reading CHARTEVENTS
+
+  vitaldb:
+    root: "C:/Users/somes/OneDrive/Desktop/Research/patient_deterioratio_RL/patient_deterioration/VitalDB.csv"
+    # Supported layouts (loader auto-detects):
+    #   Layout A — vitaldb Python package .vital files:
+    #     D:/Datasets/VitalDB/00001.vital  (one file per case)
+    #   Layout B — Pre-exported CSV per case:
+    #     D:/Datasets/VitalDB/cases/00001.csv
+    #   Layout C — Flat merged CSV:
+    #     D:/Datasets/VitalDB/vitaldb_export.csv
+    cases_csv: "cases.csv"  # metadata; may or may not exist
+    max_cases: 200
+
+outputs:
+  base: "outputs"
+  processed_data: "outputs/processed"
+  checkpoints: "outputs/checkpoints"
+  metrics: "outputs/metrics"
+  figures: "outputs/figures"
+  reports: "outputs/reports"

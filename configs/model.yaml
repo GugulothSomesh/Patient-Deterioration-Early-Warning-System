@@ -1,0 +1,22 @@
+# configs/model.yaml
+
+temporal_model:
+  type: "LSTM"          # LSTM | GRU
+  input_size: 27        # set automatically from data at runtime
+  hidden_size: 64       # reduced from 128 → 4x faster per step
+  num_layers: 1         # reduced from 2 → simpler, less overfitting on small data
+  dropout: 0.2
+  seq_len: 5            # reduced from 10 → faster sequence building
+  pred_horizon: 1
+  output_size: 27       # set automatically from data at runtime
+  batch_size: 64
+  learning_rate: 0.001
+  max_epochs: 15        # reduced from 50; early stopping handles the rest
+  patience: 5           # early stopping patience
+  grad_clip: 1.0
+  device: "cpu"
+
+state_builder:
+  use_predicted_features: true
+  use_patient_profile: true
+  profile_dim: 5        # age, sex (0/1), baseline_hr, risk_score, dataset_id

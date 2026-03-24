@@ -1,0 +1,44 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Project outputs (large artefacts)
+outputs/processed/
+outputs/checkpoints/*.pt
+outputs/metrics/
+outputs/figures/
+outputs/reports/
+
+# Keep the folder structure
+!outputs/**/.gitkeep
+
+# Datasets (never commit these)
+D:/
+data/raw/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,92 @@
+2026-03-24 14:13:50.119 | INFO     | __main__:run:69 - Preprocessing config: target_fs=32 Hz | window=256 stride=64 | norm=zscore | seed=42
+2026-03-24 14:13:53.267 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S10 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S10\S10.pkl
+2026-03-24 14:13:53.908 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 175,872 samples from S10
+2026-03-24 14:13:56.271 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S11 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S11\S11.pkl
+2026-03-24 14:13:56.801 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 167,456 samples from S11
+2026-03-24 14:13:59.299 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S13 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S13\S13.pkl
+2026-03-24 14:14:00.066 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 177,184 samples from S13
+2026-03-24 14:14:02.504 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S14 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S14\S14.pkl
+2026-03-24 14:14:02.954 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 177,536 samples from S14
+2026-03-24 14:14:05.235 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S15 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S15\S15.pkl
+2026-03-24 14:14:05.921 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 168,064 samples from S15
+2026-03-24 14:14:08.383 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S16 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S16\S16.pkl
+2026-03-24 14:14:09.133 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 180,192 samples from S16
+2026-03-24 14:14:11.917 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S17 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S17\S17.pkl
+2026-03-24 14:14:12.742 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 189,440 samples from S17
+2026-03-24 14:14:15.422 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S2 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S2\S2.pkl
+2026-03-24 14:14:15.931 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 194,528 samples from S2
+2026-03-24 14:14:18.765 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S3 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S3\S3.pkl
+2026-03-24 14:14:19.659 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 207,776 samples from S3
+2026-03-24 14:14:22.485 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S4 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S4\S4.pkl
+2026-03-24 14:14:23.018 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 205,536 samples from S4
+2026-03-24 14:14:26.235 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S5 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S5\S5.pkl
+2026-03-24 14:14:27.035 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 200,256 samples from S5
+2026-03-24 14:14:31.417 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S6 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S6\S6.pkl
+2026-03-24 14:14:32.675 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 226,272 samples from S6
+2026-03-24 14:14:35.611 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S7 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S7\S7.pkl
+2026-03-24 14:14:36.048 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 167,616 samples from S7
+2026-03-24 14:14:38.923 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S8 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S8\S8.pkl
+2026-03-24 14:14:39.360 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 174,912 samples from S8
+2026-03-24 14:14:42.122 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S9 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S9\S9.pkl
+2026-03-24 14:14:43.197 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 167,136 samples from S9
+2026-03-24 14:14:43.197 | INFO     | src.loaders.wesad_loader:load_wesad:206 - WESAD total: 2,779,776 samples from 15 subjects
+2026-03-24 14:14:43.271 | WARNING  | __main__:run:94 - PPG-DaLiA skipped: PPG-DaLiA root not found: C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project PG_FieldStudy
+2026-03-24 14:14:43.271 | WARNING  | __main__:run:103 - MIMIC-III skipped: Cannot find PATIENTS.csv or PATIENTS.csv.gz in C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\MTP\ICU_DATASETS\MIMIC_III_Dataset_500
+2026-03-24 14:14:43.277 | WARNING  | __main__:run:111 - VitalDB skipped: VitalDB root not found: C:\Users\somes\OneDrive\Desktop\Research\patient_deterioratio_RL\patient_deterioration\VitalDB.csv
+2026-03-24 14:14:43.278 | INFO     | __main__:run:120 - Total records loaded: 2,779,776
+2026-03-24 14:14:56.394 | INFO     | __main__:run:131 - Signal columns used: ['ecg', 'ppg', 'respiration', 'temperature', 'spo2', 'heart_rate', 'acc_x', 'acc_y', 'acc_z']
+2026-03-24 14:15:02.359 | INFO     | src.preprocessing.clean_signals:clean_dataframe:103 - After cleaning: 2,779,776 rows remain
+2026-03-24 14:15:04.343 | INFO     | __main__:run:136 - Cleaned DataFrame saved (2,779,776 rows)
+2026-03-24 14:15:07.872 | INFO     | src.preprocessing.windowing:create_windows:101 - Created 41,512 windows | shape (41512, 256, 9) | deterioration rate 0.120
+2026-03-24 14:15:07.986 | INFO     | src.preprocessing.windowing:subject_split:145 - Split: train=27896 val=5212 test=8404 windows
+2026-03-24 14:15:09.547 | INFO     | src.preprocessing.normalization:normalize_splits:67 - Scaler saved → outputs\processed\scaler.pkl
+2026-03-24 14:18:04.510 | INFO     | src.features.feature_engineering:extract_batch_features:86 - Features: extracted 81-dim vector for 27896 windows
+2026-03-24 14:18:39.829 | INFO     | src.features.feature_engineering:extract_batch_features:86 - Features: extracted 81-dim vector for 5212 windows
+2026-03-24 14:19:49.708 | INFO     | src.features.feature_engineering:extract_batch_features:86 - Features: extracted 81-dim vector for 8404 windows
+2026-03-24 14:20:04.782 | INFO     | __main__:run:239 - Data preparation complete:
+{'windows': {'train': 27896, 'val': 5212, 'test': 8404}, 'sequences': {'train': 27891, 'val': 5207, 'test': 8399}, 'feature_dim': 81, 'signal_cols': ['ecg', 'ppg', 'respiration', 'temperature', 'spo2', 'heart_rate', 'acc_x', 'acc_y', 'acc_z'], 'window_size': 256, 'stride': 64, 'n_channels': 9, 'target_fs': 32, 'norm_method': 'zscore', 'seq_len': 5, 'deterioration_rate': {'train': 0.11912102093490107, 'val': 0.12720644666155026, 'test': 0.11839600190385531}}
+2026-03-24 14:22:15.034 | INFO     | __main__:run:69 - Preprocessing config: target_fs=32 Hz | window=256 stride=64 | norm=zscore | seed=42
+2026-03-24 14:22:17.705 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S10 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S10\S10.pkl
+2026-03-24 14:22:18.384 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 175,872 samples from S10
+2026-03-24 14:22:20.628 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S11 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S11\S11.pkl
+2026-03-24 14:22:21.167 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 167,456 samples from S11
+2026-03-24 14:22:23.523 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S13 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S13\S13.pkl
+2026-03-24 14:22:24.264 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 177,184 samples from S13
+2026-03-24 14:22:26.518 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S14 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S14\S14.pkl
+2026-03-24 14:22:26.969 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 177,536 samples from S14
+2026-03-24 14:22:29.050 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S15 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S15\S15.pkl
+2026-03-24 14:22:29.704 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 168,064 samples from S15
+2026-03-24 14:22:32.096 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S16 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S16\S16.pkl
+2026-03-24 14:22:32.813 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 180,192 samples from S16
+2026-03-24 14:22:35.423 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S17 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S17\S17.pkl
+2026-03-24 14:22:36.235 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 189,440 samples from S17
+2026-03-24 14:22:38.870 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S2 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S2\S2.pkl
+2026-03-24 14:22:39.406 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 194,528 samples from S2
+2026-03-24 14:22:42.317 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S3 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S3\S3.pkl
+2026-03-24 14:22:43.283 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 207,776 samples from S3
+2026-03-24 14:22:46.147 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S4 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S4\S4.pkl
+2026-03-24 14:22:46.673 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 205,536 samples from S4
+2026-03-24 14:22:49.389 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S5 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S5\S5.pkl
+2026-03-24 14:22:49.936 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 200,256 samples from S5
+2026-03-24 14:22:53.147 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S6 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S6\S6.pkl
+2026-03-24 14:22:54.376 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 226,272 samples from S6
+2026-03-24 14:22:56.699 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S7 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S7\S7.pkl
+2026-03-24 14:22:57.136 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 167,616 samples from S7
+2026-03-24 14:22:59.558 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S8 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S8\S8.pkl
+2026-03-24 14:23:00.025 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 174,912 samples from S8
+2026-03-24 14:23:02.380 | INFO     | src.loaders.wesad_loader:_load_subject:118 -   Loading WESAD S9 from C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project\WESAD\S9\S9.pkl
+2026-03-24 14:23:03.537 | INFO     | src.loaders.wesad_loader:load_wesad:202 -   → 167,136 samples from S9
+2026-03-24 14:23:03.538 | INFO     | src.loaders.wesad_loader:load_wesad:206 - WESAD total: 2,779,776 samples from 15 subjects
+2026-03-24 14:23:03.619 | WARNING  | __main__:run:94 - PPG-DaLiA skipped: PPG-DaLiA root not found: C:\Users\somes\OneDrive\Desktop\SEMESTER_2_IIITM\M.TECH_2nd_Semister\Reinforcement_Learning\RL_Project PG_FieldStudy
+2026-03-24 14:23:03.620 | INFO     | __main__:run:120 - Total records loaded: 2,779,776
+2026-03-24 14:23:14.737 | INFO     | __main__:run:131 - Signal columns used: ['ecg', 'ppg', 'respiration', 'temperature', 'spo2', 'heart_rate', 'acc_x', 'acc_y', 'acc_z']
+2026-03-24 14:23:20.299 | INFO     | src.preprocessing.clean_signals:clean_dataframe:103 - After cleaning: 2,779,776 rows remain
+2026-03-24 14:23:21.829 | INFO     | __main__:run:136 - Cleaned DataFrame saved (2,779,776 rows)
+2026-03-24 14:23:25.251 | INFO     | src.preprocessing.windowing:create_windows:101 - Created 41,512 windows | shape (41512, 256, 9) | deterioration rate 0.120
+2026-03-24 14:23:25.348 | INFO     | src.preprocessing.windowing:subject_split:145 - Split: train=27896 val=5212 test=8404 windows
+2026-03-24 14:23:26.367 | INFO     | src.preprocessing.normalization:normalize_splits:67 - Scaler saved → outputs\processed\scaler.pkl
+2026-03-24 14:26:02.859 | INFO     | src.features.feature_engineering:extract_batch_features:86 - Features: extracted 81-dim vector for 27896 windows
+2026-03-24 14:26:35.447 | INFO     | src.features.feature_engineering:extract_batch_features:86 - Features: extracted 81-dim vector for 5212 windows
+2026-03-24 14:27:36.353 | INFO     | src.features.feature_engineering:extract_batch_features:86 - Features: extracted 81-dim vector for 8404 windows
+2026-03-24 14:27:49.694 | INFO     | __main__:run:239 - Data preparation complete:
+{'windows': {'train': 27896, 'val': 5212, 'test': 8404}, 'sequences': {'train': 27891, 'val': 5207, 'test': 8399}, 'feature_dim': 81, 'signal_cols': ['ecg', 'ppg', 'respiration', 'temperature', 'spo2', 'heart_rate', 'acc_x', 'acc_y', 'acc_z'], 'window_size': 256, 'stride': 64, 'n_channels': 9, 'target_fs': 32, 'norm_method': 'zscore', 'seq_len': 5, 'deterioration_rate': {'train': 0.11912102093490107, 'val': 0.12720644666155026, 'test': 0.11839600190385531}}

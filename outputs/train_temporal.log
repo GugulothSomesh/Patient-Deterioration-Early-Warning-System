@@ -1,0 +1,20 @@
+2026-03-24 14:29:55.786 | INFO     | __main__:run:58 - Loading sequence data …
+2026-03-24 14:29:56.314 | INFO     | __main__:run:134 - Model: LSTM | params=46,610
+2026-03-24 14:29:58.923 | INFO     | __main__:run:188 - Epoch   1/15 | train=16.77961 val=15.84160 f1=0.0785
+2026-03-24 14:30:00.985 | INFO     | __main__:run:188 - Epoch   2/15 | train=13.14279 val=14.01338 f1=0.2545
+2026-03-24 14:30:03.065 | INFO     | __main__:run:188 - Epoch   3/15 | train=12.04647 val=13.51834 f1=0.3500
+2026-03-24 14:30:05.120 | INFO     | __main__:run:188 - Epoch   4/15 | train=11.58206 val=13.08468 f1=0.3643
+2026-03-24 14:30:07.172 | INFO     | __main__:run:188 - Epoch   5/15 | train=11.33514 val=13.06357 f1=0.3790
+2026-03-24 14:30:09.240 | INFO     | __main__:run:188 - Epoch   6/15 | train=11.18268 val=12.92439 f1=0.3491
+2026-03-24 14:30:11.298 | INFO     | __main__:run:188 - Epoch   7/15 | train=11.03984 val=13.13104 f1=0.3769
+2026-03-24 14:30:13.377 | INFO     | __main__:run:188 - Epoch   8/15 | train=10.95869 val=12.94029 f1=0.4162
+2026-03-24 14:30:15.437 | INFO     | __main__:run:188 - Epoch   9/15 | train=10.80198 val=12.95490 f1=0.3835
+2026-03-24 14:30:17.470 | INFO     | __main__:run:188 - Epoch  10/15 | train=10.70348 val=12.95539 f1=0.3805
+2026-03-24 14:30:19.497 | INFO     | __main__:run:188 - Epoch  11/15 | train=10.51706 val=12.82097 f1=0.4116
+2026-03-24 14:30:21.526 | INFO     | __main__:run:188 - Epoch  12/15 | train=10.43061 val=12.89132 f1=0.4147
+2026-03-24 14:30:23.491 | INFO     | __main__:run:188 - Epoch  13/15 | train=10.32776 val=12.65882 f1=0.4094
+2026-03-24 14:30:25.449 | INFO     | __main__:run:188 - Epoch  14/15 | train=10.20542 val=12.70737 f1=0.4077
+2026-03-24 14:30:27.459 | INFO     | __main__:run:188 - Epoch  15/15 | train=10.17460 val=12.81461 f1=0.4060
+2026-03-24 14:30:27.459 | INFO     | src.models.lstm_predictor:restore_best:142 - Restored best model (val_loss=12.65882)
+2026-03-24 14:30:27.465 | INFO     | __main__:run:206 - Best model saved → outputs\checkpoints\temporal_model_best.pt
+2026-03-24 14:30:27.632 | INFO     | __main__:run:231 - Test metrics: {'precision': 0.3673, 'recall': 0.192, 'f1': 0.2521, 'auroc': 0.8149, 'auprc': 0.3055}

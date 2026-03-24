@@ -1,0 +1,52 @@
+# configs/preprocessing.yaml
+# ═══════════════════════════════════════════════════════════════════════════
+# Preprocessing configuration for the Patient Deterioration Pipeline.
+# Schema is validated by src/utils/schemas.PreprocessingConfig at startup.
+# Keys map 1-to-1 with schema fields — no silent defaults elsewhere.
+# ═══════════════════════════════════════════════════════════════════════════
+
+# ── Sensor / signal settings ────────────────────────────────────────────────
+signals:
+  target_fs: 32               # Resample ALL signals to this frequency (Hz)
+  signal_columns:             # Canonical names used throughout the pipeline
+    - ecg
+    - ppg
+    - respiration
+    - temperature
+    - spo2
+    - heart_rate
+    - acc_x
+    - acc_y
+    - acc_z
+
+# ── Sliding-window segmentation ─────────────────────────────────────────────
+windowing:
+  window_size: 256            # Samples per window  (256 @ 32 Hz = 8 seconds)
+  stride:       64            # Step between windows (64 @ 32 Hz = 75% overlap)
+  min_valid_ratio: 0.70       # Drop window if > 30% of values are NaN
+
+# ── Feature normalisation ────────────────────────────────────────────────────
+normalization:
+  method: "zscore"            # zscore | minmax | robust
+  fit_on: "train"             # Scaler fitted on training split only (no leakage)
+
+# ── Train / validation / test split ─────────────────────────────────────────
+split:
+  train: 0.70
+  val:   0.15
+  test:  0.15
+  split_by: "subject"         # subject = patient-level split, prevents leakage
+
+# ── Reproducibility ──────────────────────────────────────────────────────────
+random_seed: 42
+
+# ── MIMIC-III vital-sign ITEMID lookup ──────────────────────────────────────
+mimic3:
+  vital_itemids:
+    heart_rate:    [211, 220045]
+    spo2:          [646, 220277]
+    resp_rate:     [615, 618, 220210]
+    temperature_c: [223762]
+    temperature_f: [223761]
+    bp_systolic:   [51, 442, 455, 6701, 220179, 220050]
+    bp_diastolic:  [8368, 8440, 8441, 8555, 220180, 220051]

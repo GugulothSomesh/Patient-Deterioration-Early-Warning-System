@@ -1,0 +1,55 @@
+# configs/rl.yaml
+# ── FAST_MODE: set to true to train in ~5 minutes on CPU ─────────────
+fast_mode: false          # override with --fast flag at CLI
+
+environment:
+  n_actions: 5            # 0=no_alert 1=low 2=medium 3=high 4=critical
+  state_dim: null         # auto-inferred from state_builder at runtime
+  deterioration_threshold: 0.6
+  max_steps_per_episode: 100   # reduced from 200
+
+rewards:
+  correct_no_alert: 0.1
+  correct_low_alert: 0.2
+  correct_medium_alert: 0.5
+  correct_high_alert: 1.0
+  correct_critical_alert: 2.0
+  false_alarm_penalty: -0.5
+  missed_deterioration_penalty: -2.0
+  late_alert_penalty: -0.3
+  escalation_bonus: 0.1
+
+dqn:
+  gamma: 0.99
+  lr: 0.001              # slightly higher lr → converges faster
+  batch_size: 32         # reduced from 64 → faster per-step
+  buffer_size: 3000      # reduced from 10000
+  min_buffer_size: 200   # start training sooner
+  target_update_freq: 100
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_steps: 1500   # faster exploration decay
+  max_episodes: 40            # reduced from 300
+  max_steps_per_episode: 100
+  eval_every: 10
+  save_every: 10
+  device: "cpu"
+  seed: 42
+
+  # Early stopping: stop if mean reward improvement < min_delta for patience episodes
+  early_stopping_patience: 8
+  early_stopping_min_delta: 0.01
+
+# Fast-mode overrides (applied when fast_mode: true or --fast flag)
+fast_mode_overrides:
+  max_episodes: 15
+  max_steps_per_episode: 50
+  buffer_size: 1000
+  min_buffer_size: 100
+  epsilon_decay_steps: 500
+  eval_every: 5
+  save_every: 5
+  max_train_windows: 2000   # subsample training data
+
+# Normal mode dataset cap (prevents OOM on 16GB RAM)
+max_train_windows: 5000     # use first N windows for RL episodes
